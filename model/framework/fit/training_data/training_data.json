@@ -1,0 +1,32 @@
+{
+  "eos_id": "eos9ivc",
+  "slug": "anti-mtb-seattle",
+  "task": "Annotation",
+  "subtask": "Activity prediction",
+  "status": "confidential",
+  "caveat": "The training data is confidential.",
+  "label_origin": "measured",
+  "negatives": "measured",
+  "training_subset": "none",
+  "data_match": "none",
+  "endpoints": [
+    {
+      "name": "wcs_70percent_rank",
+      "status": "confidential",
+      "reason_code": "confidential",
+      "reason": "The training data is confidential."
+    },
+    {
+      "name": "mic50_10um_rank",
+      "status": "confidential",
+      "reason_code": "confidential",
+      "reason": "The training data is confidential."
+    },
+    {
+      "name": "mic90_10um_rank",
+      "status": "confidential",
+      "reason_code": "confidential",
+      "reason": "The training data is confidential."
+    }
+  ]
+}
